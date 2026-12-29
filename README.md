@@ -1,0 +1,1 @@
+# Deploy-pipeline-ni-sxematik-tasvirlab-xato-stsenariysini-tahlil-qiling
